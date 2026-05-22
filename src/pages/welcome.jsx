@@ -10,7 +10,7 @@ const Welcome = ({ user }) => {
   return (
     <div className="welcome-card">
       <h1>Welcome, {user.firstName} {user.lastName}!</h1>
-      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+      
          <p>Sequi corporis minima beatae non eligendi</p>
        <p>  Sequi corporis minima beatae non eligendi</p>
         <p>  adipisci quos illum nulla ab, fugiat aperiam dolore, </p>
